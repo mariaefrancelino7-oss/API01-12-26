@@ -1,0 +1,77 @@
+{
+  "usuarios": [
+    {
+      "id": "1",
+      "nome": "joaõ",
+      "email": "joao@gmail.com",
+      "senha": "2joão5"
+    },
+    {
+      "id": "2",
+      "nome": "Maria",
+      "email": "Maria@gmail.com",
+      "senha": "Maria30"
+    },
+    {
+      "id": "RGYmr0ZeEfQ",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "e5uCei8URf4",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "cXdCAm6FEuw",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "PomzypRAYmY",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "1kILhatLd1o",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "epLukOAPmy4",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "G9rt7YZgsqU",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "Mi8B8o3RF8c",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "NVJrkl6RtHw",
+      "nome": "",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "yfEMCag9UWM",
+      "nome": "Maria Eduarda da Costa Francelino",
+      "email": "maria.e.francelino7@gmail.comsenai.br",
+      "senha": "aaaaaa"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
